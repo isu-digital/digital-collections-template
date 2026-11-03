@@ -10,7 +10,7 @@
 # site domain, full URL to the production location of your collection
 url: https://digitalcollections.lib.iastate.edu
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /demo
+baseurl: /isudaily
 # location of code, the full url to your github repository
 source-code: https://github.com/isu-digital/digital-collections-template
 
@@ -28,16 +28,16 @@ central-search: true
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: CollectionBuilder CSV
+title: Iowa State Daily Newspapers
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: Digital Collection Magic with Static Web Technologies
+tagline: Digitized copies of ISU's student newspapers (1890-2019)
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-CSV is a template for creating digital collection exhibits using static web technology."
+description: "Iowa State University's student newspaper began publication on August 7, 1890, as the Iowa State Agricultural Student, succeeding The Aurora, which had served as the primary source of campus news for students and alumni. Over its history, the newspaper changed names several times before becoming the Iowa State Daily in 1947, expanded to daily publication in 1938 during the academic year, and transitioned to an online-only publication in 2020. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: iowa; history; midwest
+keywords: iowa; history; midwest; College student newspapers and periodicals; Student newspapers and periodicals
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: lsulli12
 
 ##########
 # COLLECTION SETTINGS
