@@ -22,5 +22,10 @@ padding: 6em
 ## About the collection
 Iowa State University's student newspaper began publication on August 7, 1890, as the Iowa State Agricultural Student, succeeding The Aurora, which had served as the primary source of campus news for students and alumni. Over its history, the newspaper changed names several times before becoming the Iowa State Daily in 1947, expanded to daily publication in 1938 during the academic year, and transitioned to an online-only publication in 2020. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community.
 
+**Note**: Issues published from 2011 through 2018 are not currently included in this digital collection. These born-digital issues are available through the link in the Related Resources section and will be added to the collection in the future.
+
+
 ## Related resources
-[Current issues](https://iowastatedaily.com/){:target="_blank" rel="noopener"} of Iowa State University's student newspaper (2020 and after), The Iowa State Daily.
+See the Iowa State Daily's site for [current issues](https://iowastatedaily.com/){:target="_blank" rel="noopener"}.
+
+ A [subset of former issues (2010-2019)](https://dr.lib.iastate.edu/handle/20.500.12876/99154){:target="_blank" rel="noopener"} are available through the Iowa State University Digital Repository. These issues will be migrated to this site in the future.
