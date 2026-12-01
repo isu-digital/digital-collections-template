@@ -33,7 +33,7 @@ title: Iowa State Daily Newspapers
 tagline: Digitized copies of ISU's student newspapers
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "Iowa State University's student newspaper began publication on August 7, 1890 and changed names several times before becoming the Iowa State Daily in 1947. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community. Note: Issues published from 2011 through 2018 are not currently in this digital collection. These are available through the Digital Repository (see link in About page)."
+description: "Iowa State University's student newspaper began publication on August 7, 1890 and changed names several times before becoming the Iowa State Daily in 1947. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community. Note: Issues published from 2011 through 2019 are not currently in this digital collection. These are available through the Digital Repository (see About page's Related Resources)."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: iowa; history; midwest; college student newspapers and periodicals; student newspapers and periodicals
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
@@ -44,12 +44,12 @@ author: lsulli12
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: isudaily-test
+metadata: isudaily
 # page generation settings [optional!]
 # [optional: only used if you need to tweak CB defaults or generate from more than one data file]
 page_gen:
-  - data: isudaily-test
-  - data: 'isudaily-test'
+  - data: isudaily
+  - data: 'isudaily'
     template: 'manifest'
     template_override: true
     name: 'objectid'
