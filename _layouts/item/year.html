@@ -30,7 +30,7 @@ custom-foot: js/years-js.html
                 </tr>
             </thead>
             <tbody>
-                {% assign issues = site.data.isudaily-test | where: "year", year %}
+                {% assign issues = site.data.isudaily | where: "year", year %}
                 {% for issue in issues %}
                 <tr>
                     <td>
