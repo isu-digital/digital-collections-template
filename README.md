@@ -10,7 +10,7 @@ Original:
 Changed to:
   {% if jumboLink != '' %}    
     <a class="text-white fs-6 position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75"
-   href="https://digitalcollections.lib.iastate.edu/digital-objects/isudaily/pdf/isudaily19521018_0001.pdf"
+   href="https://n2t.net/ark:/87292/w9sf2mn2m"
    title="Visit background image record">Featured Image</a>{% endif %}
 
 Removed locations, subjects, map from navbar and exclude section of config.yml (change made 12/1/2026 by lsulli12)   
