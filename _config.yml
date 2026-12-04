@@ -22,7 +22,7 @@ digital-assets: https://isuu00001library102stg.z21.web.core.windows.net/assets
 #
 # set to true to use elastic search box in nav. Collection search.json must be added to the search Sources! Check config-search-index for configuration.
 # if collection is not in the index, leave blank to use local lunr search instead.
-central-search: true
+central-search: false
 
 ##########
 # SITE SETTINGS
@@ -33,7 +33,7 @@ title: Iowa State Daily Newspapers
 tagline: Digitized copies of ISU's student newspapers
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "Iowa State University's student newspaper began publication on August 7, 1890 and changed names several times before becoming the Iowa State Daily in 1947. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community. Note: Issues published from 2011 through 2019 are not currently in this digital collection. These are available through the Digital Repository (see About page's Related Resources)."
+description: "Iowa State University's student newspaper began publication on August 7, 1890 and changed names several times before becoming the Iowa State Daily in 1947. The collection includes digital copies of the Iowa State Daily and its predecessor newspapers published from 1890 through 2010, documenting student life, campus events, university history, and issues affecting the Iowa State University community. Note: Issues published from 2011 through 2019 are not currently in this digital collection. These are available through the Digital Repository (see About page's Related Resources for link)."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: iowa; history; midwest; college student newspapers and periodicals; student newspapers and periodicals
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
