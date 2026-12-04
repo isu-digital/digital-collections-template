@@ -1,3 +1,21 @@
+Changelog
+nav-search-lunr.html search bar label text changed from "Search collection items" to "Search metadata". (lsulli12, 12/4/2026)
+
+This collection includes an additional "years" page which pulls all issues from each year into a data table. JPG, small, and thumb image files for each year used one the Years browse page are in the Azure "years" folder.
+
+collection-banner.html: changed "featured image" link from Liquid to a direct URL. Change made 12/3/2026 by lsulli12.
+Original:
+{% if jumboLink != '' %}
+    <a class="text-white fs-6 position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75" href="{{ jumboLink }}" title="Visit background image record">Featured Image</a>{% endif %}
+Changed to:
+  {% if jumboLink != '' %}    
+    <a class="text-white fs-6 position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75"
+   href="https://digitalcollections.lib.iastate.edu/digital-objects/isudaily/pdf/isudaily19521018_0001.pdf"
+   title="Visit background image record">Featured Image</a>{% endif %}
+
+Removed locations, subjects, map from navbar and exclude section of config.yml (change made 12/1/2026 by lsulli12)   
+
+
 # CollectionBuilder-CSV
 
 CollectionBuilder-CSV is a robust and flexible "stand alone" template for creating digital collection and exhibit websites using Jekyll and a metadata CSV.
