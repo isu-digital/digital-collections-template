@@ -64,9 +64,11 @@ Customized for Iowa State
             <h1 class="display-2">{{ page.banner-heading | default: site.title }}</h1>
             {% if page.banner-sub-heading != false and page.banner-sub-heading or site.tagline %}<p class="mb-0">{{ page.banner-sub-heading | default: site.tagline }}</p>{% endif %}
         </div>
-    </div>
-    {% if jumboLink != '' %}
-    <a class="text-white fs-6 position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75" href="{{ jumboLink }}" title="Visit background image record">Featured Image</a>{% endif %}
+    </div>   
+    {% if jumboLink != '' %}    
+    <a class="text-white fs-6 position-absolute bottom-0 end-0 px-2 bg-dark bg-opacity-75"
+   href="https://digitalcollections.lib.iastate.edu/digital-objects/isudaily/pdf/isudaily19521018_0001.pdf"
+   title="Visit background image record">Featured Image</a>{% endif %}
 </header>
 {% if site.data.theme.content-alert == true %}{% include index/content-alert.html %}{% endif %}
 {%- else -%}
